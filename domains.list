@@ -1,10 +1,10 @@
 # domains.list
-# Updated: 2026-12-04
-# Entries: 740
-# Source: https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/300324058785ffab06df8725e18969f835d73618/data/private
-# Source: https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/300324058785ffab06df8725e18969f835d73618/data/category-ru
-# Source: https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/300324058785ffab06df8725e18969f835d73618/data/whitelist
-# Source: https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/300324058785ffab06df8725e18969f835d73618/data/apple
+# Updated: 2026-12-05
+# Entries: 746
+# Source: https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/aa059fc6ac00fa381d474896c7e959873d9bdc59/data/private
+# Source: https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/aa059fc6ac00fa381d474896c7e959873d9bdc59/data/category-ru
+# Source: https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/aa059fc6ac00fa381d474896c7e959873d9bdc59/data/whitelist
+# Source: https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/aa059fc6ac00fa381d474896c7e959873d9bdc59/data/apple
 # Attribution and data terms: NOTICE in this repository.
 # The private dotless-hostname expression is not included.
 DOMAIN-SUFFIX,lan
@@ -747,3 +747,9 @@ DOMAIN-SUFFIX,ocsp.digicert.cn
 DOMAIN-SUFFIX,ocsp.digicert.com
 DOMAIN-SUFFIX,push.apple.com
 DOMAIN-SUFFIX,identity.apple.com
+DOMAIN-SUFFIX,apps.apple.com
+DOMAIN-SUFFIX,downloaddispatch.itunes.apple.com
+DOMAIN-SUFFIX,iosapps.itunes.apple.com
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,osxapps.itunes.apple.com
+DOMAIN-SUFFIX,phobos.apple.com

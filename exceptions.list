@@ -1,10 +1,10 @@
 # exceptions.list
-# Updated: 2026-12-04
+# Updated: 2026-12-05
 # Entries: 260
-# Source: https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/300324058785ffab06df8725e18969f835d73618/data/google-play
-# Source: https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/300324058785ffab06df8725e18969f835d73618/data/github
-# Source: https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/300324058785ffab06df8725e18969f835d73618/data/youtube
-# Source: https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/300324058785ffab06df8725e18969f835d73618/data/telegram
+# Source: https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/aa059fc6ac00fa381d474896c7e959873d9bdc59/data/google-play
+# Source: https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/aa059fc6ac00fa381d474896c7e959873d9bdc59/data/github
+# Source: https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/aa059fc6ac00fa381d474896c7e959873d9bdc59/data/youtube
+# Source: https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/aa059fc6ac00fa381d474896c7e959873d9bdc59/data/telegram
 # Attribution and data terms: NOTICE in this repository.
 DOMAIN-SUFFIX,gvt1.com
 DOMAIN-SUFFIX,googleplay.com
